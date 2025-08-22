@@ -1,0 +1,155 @@
+:root {
+  --base-color: #1c1e33;
+  --accent-color: #ee3a57;
+  --primary-color: #f4f4f4;
+  --button-color: #ccc;
+  --shade-color: #25273e;
+  /* #5eee3a */
+}
+
+/* Hero Section */
+.hero {
+  background-image: url("../images/bg.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 600px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #f4f4f4;
+}
+
+.hero h2 {
+  font-size: 3em;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+/* About Section */
+.about-content {
+  padding: 60px 20px;
+  width: 80%;
+  margin: auto;
+}
+
+.about-content h3 {
+  font-size: 2.5em;
+  color: var(--accent-color);
+  margin-bottom: 20px;
+}
+
+.about-content p {
+  font-size: 1.2em;
+  line-height: 1.8;
+  color: var(--button-color);
+  margin-bottom: 30px;
+}
+
+/* Our Values Section */
+.values {
+  width: 80%;
+  margin: auto;
+  background-color: var(--shade-color);
+  padding: 50px;
+}
+
+.values h3 {
+  font-size: 2.5em;
+  color: var(--accent-color);
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.values .value {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 20px 0;
+}
+
+.values .value img {
+  width: 100px;
+  height: 100px;
+  margin: 0 20px;
+  border-radius: 10px;
+}
+
+.values .value p {
+  font-size: 1.3em;
+  color: var(--button-color);
+  max-width: 800px;
+}
+
+/*Our achievements*/
+.achievements {
+  padding: 60px 20px;
+  background-color: var(--shade-color);
+  width: 80%;
+  margin: auto;
+  margin-top: 30px;
+}
+
+.achievements h3 {
+  text-align: center;
+  font-size: 2.5em;
+  color: var(--accent-color);
+  margin-bottom: 20px;
+}
+.achievements ul {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  align-items: center;
+  justify-content: center;
+}
+
+.achievements p {
+  font-size: 1.2em;
+  line-height: 1.8;
+  color: var(--button-color);
+  margin-bottom: 30px;
+}
+
+/* Team Section */
+.team {
+  padding: 60px 20px;
+  background-color: var(--base-color);
+}
+
+.team h3 {
+  font-size: 2.5em;
+  color: var(--accent-color);
+  margin-bottom: 30px;
+}
+
+.team .team-members {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.team .member {
+  margin: 20px;
+  width: 250px;
+}
+
+.team .member img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.team .member h4 {
+  text-align: center;
+  font-size: 1.5em;
+  margin-top: 15px;
+  margin-bottom: 10px;
+  color: var(--primary-color);
+}
+
+.team .member p {
+  text-align: center;
+  font-size: 1.1em;
+  color: var(--button-color);
+}

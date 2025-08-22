@@ -1,0 +1,69 @@
+:root {
+  --base-color: #1c1e33;
+  --accent-color: #ee3a57;
+  --primary-color: #f4f4f4;
+  --button-color: #ccc;
+  --shade-color: #25273e;
+  /* #5eee3a */
+}
+.content {
+  min-height: 70vh;
+  margin-top: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+}
+
+/* Header and message styling */
+.content h1 {
+  font-size: 48px;
+  margin: 0 0 20px;
+  text-shadow: 2px 2px 5px var(--primary-color);
+}
+
+.content p {
+  font-size: 18px;
+  margin-bottom: 40px;
+  color: var(--primary-color);
+}
+
+/* Keyframe animation for popups */
+@keyframes popupAnimation {
+  0% {
+    transform: scale(0);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.card {
+  display: inline-block;
+  margin: 20px;
+  padding: 20px;
+  background: var(--accent-color);
+  border-radius: 10px;
+  width: 300px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.card h3 {
+  margin-bottom: 10px;
+  font-size: 20px;
+  color: #ccc;
+}
+
+.card p {
+  color: #f4f4f4;
+}

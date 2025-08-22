@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Interactive Popup Demo</title>
+    <link rel="stylesheet" href="../styles/css/all.min.css" />
+    <link rel="stylesheet" href="../styles/popup.css" />
+    <link rel="stylesheet" href="../styles/general2.css" />
+  </head>
+  <body>
+    <header>
+      <div class="left">
+        <p class="logo-container">
+          <a href="index.html" class="logo">KE<span>n</span>ZY</a>
+        </p>
+      </div>
+
+      <nav>
+        <div class="nav-links">
+          <a href="index.html" class="dashboard">Home</a>
+          <a href="about.html" class="about">About</a>
+          <a href="contactpage.html" class="contact">Contact</a>
+          <a href="popup.html" class="popups">Pop-ups</a>
+          <a href="loginpage.html" class="signin">Sign in</a>
+          <a href="signuppage.html" class="signin">Join</a>
+        </div>
+      </nav>
+
+      <div class="right">
+        <i class="fa-solid fa-bars" id="hamburger"></i>
+        <img src="../images/sun.png" class="icon" />
+      </div>
+    </header>
+
+    <div class="content">
+      <h1>Demonstration of PopUps</h1>
+      <p>
+        Get ready for a fun, interactive experience! Click on the cards below to
+        see some JavaScript popups in action.
+      </p>
+
+      <div class="popup-buttons">
+        <div class="card" onclick="showAlert()">
+          <h3>Alert Popup</h3>
+          <p>Get a simple message!</p>
+        </div>
+
+        <div class="card" onclick="showConfirm()">
+          <h3>Confirm Popup</h3>
+          <p>Choose between Yes or No!</p>
+        </div>
+
+        <div class="card" onclick="showPrompt()">
+          <h3>Prompt Popup</h3>
+          <p>Ask for user input!</p>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <div class="footer-container">
+        <div class="footer-contact">
+          <h4>Contact</h4>
+          <p>Email: <a href="mailto:kenzy@designs.com">kenzy@designs.com</a></p>
+          <p>Phone: +233 546 945 944</p>
+          <p>Phone: +233 508 882 161</p>
+        </div>
+        <div class="footer-services">
+          <h4>Services</h4>
+          <p>Logo design</p>
+          <p>Branding</p>
+          <p>Web design</p>
+          <p>many more...</p>
+        </div>
+        <div class="footer-social">
+          <h4>Follow Us</h4>
+          <div class="social">
+            <div class="social-icons">
+              <p class="social-icon">
+                <i class="fa-brands fa-facebook"></i>
+              </p>
+              <p class="social-icon">
+                <i class="fa-brands fa-instagram"></i>
+              </p>
+              <p class="social-icon">
+                <i class="fa-brands fa-twitter"></i>
+              </p>
+            </div>
+            <p class="handle">kenzy_designs</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="rights">
+        <p>&copy; 2025 KEnZY. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <script src="../scripts/general.js"></script>
+    <script src="../scripts/popup.js
+    "></script>
+  </body>
+</html>

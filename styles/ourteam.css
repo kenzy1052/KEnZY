@@ -1,0 +1,77 @@
+main {
+  display: flex;
+  flex-direction: column;
+  padding: 2% 6%;
+}
+
+section .header {
+  text-align: center;
+}
+.header h1 {
+  font-size: 15px;
+  color: #2cf19f;
+  text-shadow: 1px 1px 10px #2cf19f;
+  margin-bottom: 15px;
+}
+
+.header h2 span {
+  padding-bottom: 3px;
+  border-bottom: 3px solid #2cf19f;
+}
+.header h2 {
+  margin-bottom: 50px;
+}
+
+.team-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+.image-text {
+  cursor: pointer;
+  margin: 10px;
+  padding: 0;
+  background-color: #212121;
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  justify-content: center;
+  width: 320px;
+  box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.3);
+  transition: 0.3s;
+}
+.image-text img {
+  height: 200px;
+  margin-top: -30px;
+  width: 150px;
+  margin-bottom: -4px;
+  transition: 0.3s;
+}
+.texts {
+  margin-right: 10px;
+}
+.name {
+  font-weight: bold;
+  font-size: 20px;
+}
+.label {
+  font-style: italic;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+.position {
+  color: #2cf19f;
+  font-size: 15px;
+  transition: 0.3s;
+}
+.image-text:hover {
+  background-color: #ccc;
+  color: #212121;
+}
+.image-text:hover .position {
+  color: aqua;
+  text-shadow: 0 0 10px #2cf19f;
+}
+.image-text:hover img {
+  transform: scale(1.1);
+}

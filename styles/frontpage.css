@@ -1,0 +1,32 @@
+
+
+main {
+  margin: 90px auto;
+  padding: 20px;
+  gap: 50px;
+  max-width: 1000px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.title {
+  width: 600px;
+  font-size: 2.8rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  width: 600px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.image {
+  background-color: red;
+  height: 300px;
+  width: 300px;
+  border-radius: 15px;
+}

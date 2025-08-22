@@ -1,0 +1,96 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #111;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.h1-container {
+  padding: 2em 1em;
+}
+
+h1 {
+  font-size: 3.5em;
+  text-align: center;
+  color: #fff;
+}
+
+/* Grid Container */
+.row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  justify-content: center;
+  gap: 30px;
+  padding: 2em;
+  max-width: 1000px; /* Prevents overflow */
+}
+
+.card {
+  width: 250px;
+  background-color: #222;
+  padding: 1.5em;
+  border-radius: 0.6em;
+  color: #ccc;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.card .img-container {
+  width: 130px;
+  height: 130px;
+  background-color: #eff;
+  padding: 0.3em;
+  border-radius: 50%;
+  margin: 0 auto 1em auto;
+  transition: transform 0.3s;
+}
+
+.card img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.card h3 {
+  font-weight: 500;
+}
+
+.card p {
+  font-weight: 300;
+  text-transform: uppercase;
+  margin-top: 0.5em;
+  letter-spacing: 2px;
+}
+
+/* Hover Effect */
+.card:hover {
+  background-color: black;
+  color: white;
+}
+.card:hover .img-container {
+  transform: scale(1.2);
+}
+
+/* RESPONSIVE LAYOUT */
+@media (max-width: 1024px) {
+  .row {
+    grid-template-columns: repeat(2, 1fr); /* 2 per row */
+  }
+}
+
+@media (max-width: 768px) {
+  .row {
+    grid-template-columns: repeat(1, 1fr); /* 1 per row on mobile */
+  }
+}
